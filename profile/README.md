@@ -1,5 +1,5 @@
 # iDevEx
 
-## Internal Developer Experience
+## Intelligent Developer Experience
 
 💻 Better DevEx, Higher Productivity.
